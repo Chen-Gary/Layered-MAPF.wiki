@@ -25,3 +25,13 @@ Please refer to the provided config files to set the values. Some fields are ill
 
 ![image](https://user-images.githubusercontent.com/75373727/210761571-2c5cff69-bcc9-4732-a7ba-0e2ec9fe4c41.png)
 
+
+## 3. Remarks
+
+At this point, you will have to adjust the camera manually if the grid map dimension changes...
+
+![image](https://user-images.githubusercontent.com/75373727/210766872-d6def7a8-dab1-45b9-9f6c-29bd8d8ef56f.png)
+
+Some important parameters are marked in red boxes: 
+
+![image](https://user-images.githubusercontent.com/75373727/210766927-25cf4f13-6c42-4f0b-9ae3-d9731b9b9bae.png)
